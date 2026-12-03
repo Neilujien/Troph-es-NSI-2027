@@ -13,4 +13,4 @@ f(random.randint)
 va associer un etat de santée a la personne
 aucune discrimination
 2eme partie:
-vente des image a israel
+vente des image a israel vdfggfgfg
