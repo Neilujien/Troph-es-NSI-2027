@@ -13,4 +13,15 @@ f(random.randint)
 va associer un etat de santée a la personne
 aucune discrimination
 2eme partie:
-vente des image a israel vdfggfgfg
+vente des image a israel
+
+Gta VII
+graphism: good
+connection: fast
+move: zqsd
+pnjs: smart
+jiggles phisiscs: very high
+if cheater:
+    ban
+else:
+    continue
