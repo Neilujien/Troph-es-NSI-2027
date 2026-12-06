@@ -25,3 +25,5 @@ if cheater:
     ban
 else:
     continue
+
+-1 sur la moyenne les jeunes je vous vois
