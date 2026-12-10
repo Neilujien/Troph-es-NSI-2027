@@ -1,6 +1,4 @@
-# 🚀 Nom de votre Projet
-
-Pharmacie simulator
+# 🚀 Pharma-Sim
 
 ## 📝 Description
 
