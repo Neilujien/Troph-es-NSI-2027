@@ -1,2 +1,2 @@
-for i in range(7):
-    print("gay")
+class Joueur :
+    def __init__ 
