@@ -9,14 +9,28 @@ fenetre = pyglet.window.Window(
 )
 
 sprite = pyglet.sprite.Sprite(image, x=400, y=250)
+
+@fenetre.event
+def on_key_press(symbol, modifiers):
+
+    if symbol == pyglet.window.key.RIGHT:
+        sprite.x += 100
+
+    elif symbol == pyglet.window.key.LEFT:
+        sprite.x -= 100
+
+    elif symbol == pyglet.window.key.UP:
+        sprite.y += 100
+
+    elif symbol == pyglet.window.key.DOWN:
+        sprite.y -= 100
+
+    elif symbol == pyglet.window.key.ESCAPE:
+        pyglet.app.exit()
+
 @fenetre.event
 def on_draw():
     fenetre.clear()
     sprite.draw()
-
-@fenetre.event
-def on_key_press(symbol, modifiers):
-    if symbol == pyglet.window.key.ESCAPE:
-        pyglet.app.exit()
         
 pyglet.app.run()
